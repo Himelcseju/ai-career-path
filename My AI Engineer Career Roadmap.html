@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My AI Engineer Career Roadmap</title>
+<style>
+:root{--ink:#18243a;--muted:#69758a;--line:#e1e7f0;--bg:#f4f6fa;--card:#fff;--blue:#3157d5;--green:#14966a;--pale:#edf2ff;--shadow:0 12px 32px rgba(31,47,78,.08);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#edf2ff;--muted:#abb7ce;--line:#313d55;--bg:#111827;--card:#182235;--pale:#283659;--shadow:0 12px 32px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{--ink:#edf2ff;--muted:#abb7ce;--line:#313d55;--bg:#111827;--card:#182235;--pale:#283659;--shadow:0 12px 32px rgba(0,0,0,.25)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+header{position:relative;overflow:hidden;background:linear-gradient(125deg,#0d1836,#243f83 60%,#5a4fcf);color:#fff;padding:56px 0 70px}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.hero{position:relative;z-index:1}.row{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+h1{font-size:clamp(2.1rem,6vw,4rem);line-height:1.04;letter-spacing:-.04em;margin:14px 0 16px;max-width:780px}
+header p{max-width:740px;color:#dde6ff;margin:0}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.15);border-radius:30px;padding:6px 13px;font-size:.78rem;font-weight:800;letter-spacing:.04em}
+.chips-hero{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.ic{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+button{border:0;border-radius:10px;padding:10px 14px;background:var(--blue);color:#fff;font:inherit;font-weight:750;cursor:pointer;margin:4px 6px 4px 0;display:inline-flex;gap:7px;align-items:center}
+button.sec{background:var(--pale);color:var(--blue)}.round{width:44px;height:44px;border-radius:50%;padding:0;justify-content:center;background:rgba(255,255,255,.15);margin:0}
+main{padding:26px 0 60px}.panel,.stage,.callout{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:0 0 18px;box-shadow:var(--shadow)}
+h2{font-size:1.35rem;letter-spacing:-.02em;margin:0}p{margin:8px 0}.muted,.note{color:var(--muted)}.note{font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin-top:14px}
+.stat{background:linear-gradient(145deg,var(--card),var(--pale));border:1px solid var(--line);border-radius:14px;padding:16px}.stat strong{display:flex;gap:8px;align-items:center;margin-bottom:5px;color:var(--blue)}
+.tag{display:inline-block;background:var(--pale);color:var(--blue);border-radius:30px;padding:4px 11px;font-size:.78rem;font-weight:750;margin:3px 4px 3px 0}
+.toolbar{display:flex;gap:10px;margin:0 0 18px}.search{flex:1}.search input{width:100%;height:46px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:0 16px;font:inherit}
+.flt{background:var(--card);color:var(--muted);border:1px solid var(--line)}.flt.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.pl{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center}.bar{height:10px;background:var(--line);border-radius:20px;overflow:hidden;margin:12px 0 8px}#bar{height:100%;width:0;background:linear-gradient(90deg,var(--blue),#3cb08a);transition:width .45s}
+.ring{--pct:0;position:relative;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--green) calc(var(--pct)*1%),var(--line) 0)}.ring:before{content:"";position:absolute;width:80px;height:80px;border-radius:50%;background:var(--card)}.ring span{position:relative;font-weight:850;font-size:1.2rem}
+.callout{border-left:5px solid var(--green)}.callout h2{display:flex;gap:10px;align-items:center}
+.sh{display:flex;gap:14px;align-items:center;cursor:pointer;user-select:none}.sh h2{flex:1}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;flex:none;font-size:1.25rem}.ico .ic{width:24px;height:24px}
+.wk{font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--pale);padding:6px 10px;border-radius:30px;white-space:nowrap}
+.stage.c .sb{display:none}.sb{margin-top:10px}
+.logos{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.logo{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg);border-radius:30px;padding:4px 12px 4px 4px;color:var(--ink);text-decoration:none;font-size:.86rem;font-weight:700;transition:.15s}
+.logo:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--blue)}
+.mk{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.68rem;font-weight:900;color:#fff;letter-spacing:-.02em}
+.task{display:flex;gap:12px;padding:9px 10px;border-bottom:1px dashed var(--line);border-radius:9px}.task:hover{background:var(--pale)}.task:last-child{border:0}
+.task input{margin-top:6px;width:18px;height:18px;accent-color:var(--green)}.task label{flex:1;cursor:pointer}.task.done label{text-decoration:line-through;color:var(--muted)}
+.proj{display:flex;gap:10px;background:var(--pale);border-radius:12px;padding:12px 14px;margin:10px 0}.proj .ic{color:var(--blue);margin-top:3px}
+table{width:100%;border-collapse:collapse}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--pale);font-size:.86rem}
+.hidden{display:none!important}footer{text-align:center;color:var(--muted);font-size:.88rem;padding:16px}
+#top{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;padding:0;justify-content:center;opacity:0;pointer-events:none;transition:.2s}#top.v{opacity:1;pointer-events:auto}
+@media(max-width:700px){.row{display:block}.round{position:absolute;right:16px;top:-30px}.wk{display:none}table{display:block;overflow-x:auto}.filters{display:none}.pl{grid-template-columns:1fr auto}.ring{width:84px;height:84px}.ring:before{width:62px;height:62px}}
+@media print{.toolbar,#top,.round,button{display:none!important}.stage.c .sb{display:block}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}.stage,.panel{box-shadow:none;break-inside:avoid}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4a3 3 0 0 0-3 0z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L3 21l1.8-5.5A8 8 0 1 1 21 12z"/><path d="M8 11h8M8 14h5"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M8 11h6M11 8v6"/></symbol>
+<symbol id="bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 13v1M15 13v1M9 17h6"/><circle cx="12" cy="3" r="1"/></symbol>
+<symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3M7.5 15h9"/></symbol>
+<symbol id="cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 9.5 4 4 0 0 1 17.5 18z"/><path d="M12 12v5M9.5 14.5L12 12l2.5 2.5"/></symbol>
+<symbol id="brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2.2 6.3L21 12l-6.8 2.7L12 21l-2.2-6.3L3 12l6.8-2.7z"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></symbol>
+<symbol id="tools" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20 14A8 8 0 1 1 10 4a6.5 6.5 0 0 0 10 10z"/></symbol>
+<symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+</defs></svg>
+
+<header><svg id="net" aria-hidden="true"></svg><div class="wrap hero">
+<div class="row"><div>
+<div class="badge"><svg class="ic"><use href="#spark"/></svg>PERSONAL CAREER PLAN · 36 WEEKS</div>
+<h1>My AI Engineer Career Roadmap</h1>
+<p>From experienced software developer to Applied AI / Generative AI Engineer — building, evaluating and deploying real AI applications for Ireland, the UK, Germany, the Netherlands and other international markets.</p>
+<div class="chips-hero" id="heroChips"></div></div>
+<button class="round" id="theme" aria-label="Toggle dark mode"><svg class="ic"><use href="#moon"/></svg></button></div>
+</div></header>
+
+<main class="wrap">
+<div class="toolbar"><div class="search"><input id="q" type="search" placeholder="Search stages, skills or projects..." aria-label="Search roadmap"></div>
+<div class="filters"><button class="flt on" data-f="all">All</button><button class="flt" data-f="todo">To do</button><button class="flt" data-f="done">Complete</button></div></div>
+
+<section class="panel"><h2>My starting point</h2>
+<div class="grid">
+<div class="stat"><strong><svg class="ic"><use href="#target"/></svg>Already completed</strong>Machine Learning course; Generative AI with LLMs</div>
+<div class="stat"><strong><svg class="ic"><use href="#brain"/></svg>Currently studying</strong>Andrew Ng's Deep Learning course (partially completed)</div>
+<div class="stat"><strong><svg class="ic"><use href="#code"/></svg>Existing strengths</strong>8 years software development; Java, Oracle, React; Python apps; cloud deployment</div>
+<div class="stat"><strong><svg class="ic"><use href="#clock"/></svg>Study commitment</strong>8–10 hours each week</div></div>
+<p><span class="tag">Target role</span><span class="tag">Applied AI Engineer</span><span class="tag">LLM Engineer</span><span class="tag">AI Software Engineer</span></p>
+<p class="note">Adjust the calendar if work or family commitments change; completing the projects matters more than hitting an exact date.</p></section>
+
+<section class="panel"><h2>My progress tracker</h2>
+<div class="pl"><div><p class="muted">Tick tasks as you complete them. Progress is saved in this browser on this device.</p>
+<div class="bar"><div id="bar"></div></div><strong id="pt">0% completed</strong>
+<div><button class="sec" onclick="window.print()"><svg class="ic"><use href="#print"/></svg>Print / PDF</button><button class="sec" onclick="resetP()"><svg class="ic"><use href="#reset"/></svg>Reset</button></div></div>
+<div class="ring" id="ring"><span id="rt">0%</span></div></div></section>
+
+<section class="callout"><h2><svg class="ic" style="color:var(--green)"><use href="#brain"/></svg>Do I really need neural networks in the age of AI coding agents?</h2>
+<p><strong>Yes — but you do not need to become a neural-network researcher.</strong> AI coding agents can write code, but they do not remove the need to understand the systems that code uses. Transformer-based LLMs are built from neural-network components.</p>
+<ul><li><strong>Understand the concepts:</strong> weights, layers, activations, loss, gradient descent, backpropagation, embeddings and attention.</li>
+<li><strong>Understand Transformers:</strong> they connect neural networks to the LLMs, tokenisation and embeddings used in real applications.</li>
+<li><strong>Make engineering decisions:</strong> choose models, understand fine-tuning, evaluate quality, diagnose hallucinations, balance accuracy, latency and cost.</li>
+<li><strong>Use coding agents productively:</strong> verify architecture, data flow, security, tests and model behaviour.</li></ul>
+<p><strong>How much maths?</strong> Enough linear algebra, probability and calculus to understand what is happening — no need to derive backpropagation by hand.</p>
+<p><strong>About Andrew Ng's course:</strong> don't abandon it. Complete the core neural-network and sequence/Transformer concepts; if a derivation gets too detailed, understand its purpose, note it and move on.</p></section>
+
+<div id="stages"></div>
+
+<section class="panel"><h2>Weekly routine (8–10 hours)</h2>
+<table><thead><tr><th>Activity</th><th>Weekly time</th><th>Rule</th></tr></thead><tbody>
+<tr><td>Course / reading</td><td>2 hours</td><td>One focused topic, not endless videos.</td></tr>
+<tr><td>Guided coding exercises</td><td>2 hours</td><td>Write the code yourself before checking solutions.</td></tr>
+<tr><td>Main project</td><td>3–4 hours</td><td>Commit working increments to GitHub.</td></tr>
+<tr><td>Interview practice / revision</td><td>1 hour</td><td>Explain concepts aloud and solve one coding problem.</td></tr>
+<tr><td>Notes and planning</td><td>30–60 minutes</td><td>Record what worked, what failed and next week's task.</td></tr></tbody></table></section>
+
+<section class="panel"><h2><svg class="ic"><use href="#bot"/></svg> How to use AI coding agents without losing engineering skill</h2>
+<ol><li>Ask the agent to explain the design before generating code.</li><li>Break work into small tasks and review every diff.</li><li>Write or inspect tests; never trust generated code without running it.</li><li>Ask it to explain security, data flow, failure cases and performance.</li><li>Keep a short note: what did I understand that I could not explain yesterday?</li></ol>
+<p><strong>Rule:</strong> use AI to accelerate implementation, not to outsource your understanding.</p></section>
+
+<section class="panel"><h2>Interview readiness checklist</h2><ul>
+<li>I can explain ML vs deep learning vs LLMs vs RAG vs agents.</li><li>I can build and test a Python API without relying entirely on an AI agent.</li><li>I can explain embeddings, chunking, vector search, reranking and RAG evaluation.</li><li>I can design a safe tool-using agent with human approval.</li><li>I can deploy, monitor and troubleshoot an AI application.</li><li>I can explain architecture choices, trade-offs and failures from my own projects.</li><li>I can discuss my projects clearly in an English technical interview.</li></ul></section>
+<footer>Personal learning plan · Review every Sunday · Checkboxes are stored in this browser only.</footer>
+</main>
+<button id="top" aria-label="Back to top"><svg class="ic"><use href="#up"/></svg></button>
+
+<script>
+// brand chips: [name, url, colour, initials]
+const L={
+ng:["Coursera · Deep Learning","https://www.coursera.org/specializations/deep-learning","#0056d2","C"],
+pt:["PyTorch","https://pytorch.org/tutorials/","#ee4c2c","Pt"],
+b3:["3Blue1Brown","https://www.3blue1brown.com/topics/neural-networks","#3b6fb6","3B"],
+py:["Python","https://docs.python.org/3/tutorial/","#3776ab","Py"],
+fa:["FastAPI","https://fastapi.tiangolo.com/tutorial/","#059586","FA"],
+ts:["pytest","https://docs.pytest.org/","#0a9edc","pt"],
+dc:["DataCamp","https://www.datacamp.com/tracks/associate-ai-engineer-for-developers","#05192d","DC"],
+lc:["LangChain","https://docs.langchain.com/","#1c3c3c","🦜"],
+ol:["Ollama","https://ollama.com/","#222","🦙"],
+dt:["LLM Zoomcamp","https://github.com/DataTalksClub/llm-zoomcamp","#e4572e","DT"],
+hf:["Hugging Face","https://huggingface.co/learn/llm-course","#f5a800","🤗"],
+ch:["ChromaDB","https://docs.trychroma.com/","#e8a317","Cr"],
+ag:["HF Agents Course","https://huggingface.co/learn/agents-course","#f5a800","🤗"],
+la:["LangChain Academy","https://academy.langchain.com/","#1c3c3c","🦜"],
+mc:["MCP","https://modelcontextprotocol.io/","#6b4fd8","M"],
+dk:["Docker","https://docs.docker.com/get-started/","#2496ed","🐳"],
+ml:["MLflow","https://mlflow.org/docs/latest/","#0194e2","ML"],
+az:["Azure","https://learn.microsoft.com/en-us/training/azure/","#0078d4","Az"],
+ti:["Tech Interview Handbook","https://www.techinterviewhandbook.org/","#16a34a","TI"],
+lt:["LeetCode","https://leetcode.com/","#f59e0b","LC"]};
+const S=[
+["brain","#6a4fd8","Stage 1 — Finish the essential deep-learning foundations","Weeks 1–3","Understand neural networks and Transformers at an engineering level, without getting stuck in advanced maths.","Neurons and layers; activations; loss; gradient descent; backpropagation (conceptually); embeddings; attention; Transformer architecture.",["ng","pt","b3"],["Assignment","Train a small PyTorch classifier; inspect training/validation loss; explain overfitting; load a pretrained Transformer and run inference."],["Explain a neural network, loss function and gradient descent in my own words.","Complete one small PyTorch training exercise.","Explain at a high level how attention and Transformers work."]],
+["code","#3157d5","Stage 2 — Python for production AI applications","Weeks 4–5","Write maintainable, testable Python services — not just notebooks.","Packages and virtual environments; OOP; type hints; Pydantic; exceptions and logging; pytest; Git; REST APIs; async basics.",["py","fa","ts"],["Assignment","Build a small document-processing service with clean modules, validation, logging and unit tests."],["Create a structured Python project with requirements and README.","Build and test a small REST endpoint.","Push the project to GitHub with meaningful commits."]],
+["chat","#0e9aa7","Stage 3 — LLM application engineering","Weeks 6–8","Move from calling a model to building a dependable application around it.","Model APIs and local models; prompting; structured outputs; tool/function calling; streaming; conversation state; retries; rate limits; token/cost management.",["dc","lc","ol"],["Assignment","A Python service that accepts a question, calls an LLM, returns validated JSON, handles failures and records usage/latency."],["Build a structured-output LLM endpoint.","Add tool calling and robust error handling.","Write tests for successful and failed model responses."]],
+["search","#d9822b","Stage 4 — RAG and retrieval engineering","Weeks 9–14","Build a document question-answering system and measure whether retrieval is good.","PDF/DOCX parsing; chunking; embeddings; vector search; metadata filters; hybrid search; reranking; citations; retrieval and RAG evaluation.",["dt","hf","ch"],["Project 1","Upgrade the existing local Ollama chatbot into an enterprise-style RAG assistant using safe sample documents, with citations, retrieval tests and a small evaluation dataset."],["Ingest PDF and DOCX files and preserve metadata.","Generate embeddings and implement vector retrieval.","Add source-grounded answers and citations.","Create at least 30 test questions and evaluate retrieval/answer quality."]],
+["bot","#d6336c","Stage 5 — AI agents and workflow orchestration","Weeks 15–19","Build controlled agents that use tools and follow multi-step workflows.","Tool calling; agent vs workflow; state; LangGraph; planning and execution; human approval; guardrails; MCP basics; tracing and debugging.",["ag","la","mc"],["Project 2","A loan-application assistant using synthetic data: retrieve details, check a mock document checklist, explain missing items, recommend a next step. It must not approve or reject real loans autonomously."],["Build an agent that calls at least two well-defined tools.","Add state and a human-approval step.","Add guardrails, tool permissions and execution logs."]],
+["flask","#8a4fd8","Stage 6 — Model skills and evaluation","Weeks 20–23","Understand when to use a pretrained model, fine-tuning or a different model.","Hugging Face Transformers; tokenizers; inference; model selection; embeddings; LoRA/PEFT concepts; quantization; fine-tuning; evaluation and error analysis.",["hf","pt"],["Assignment","Compare two pretrained models on a small classification or extraction task; record accuracy, latency, memory and limitations. Fine-tune only if the task benefits."],["Run inference with a pretrained Transformer.","Compare two models using a repeatable test set.","Explain when RAG is preferable to fine-tuning, and vice versa."]],
+["cloud","#2f7fe0","Stage 7 — Production, cloud and MLOps","Weeks 24–29","Make an AI application deployable, observable, secure and maintainable.","FastAPI; Docker; CI/CD; secrets management; authentication; logging; tracing; monitoring; latency and cost; deployment to one cloud.",["dk","ml","az"],["Assignment","Containerise the RAG app, add tests and CI, deploy to Azure or another cloud you can access, and document how to operate it."],["Dockerise the application.","Add GitHub Actions tests and linting.","Deploy a working demo with authentication and safe secrets handling.","Document monitoring, failure handling and cost/latency trade-offs."]],
+["brief","#14966a","Stage 8 — Portfolio and international job preparation","Weeks 30–36","Demonstrate engineering ability and prepare for technical and behavioural interviews.","Portfolio: (1) enterprise RAG assistant; (2) tool-using agent with human approval; (3) deployed AI service with tests, monitoring and docs. Interview topics: Python and APIs; SQL; ML basics; Transformers; RAG; agents; system design; Docker/cloud; security.",["ti","lt","dt"],["Goal","Publish three polished repositories, then practise interviews with documentation-backed architecture discussions."],["Publish three polished GitHub repositories with architecture diagrams and setup instructions.","Prepare a concise CV and LinkedIn profile for Applied AI roles.","Complete at least six mock technical interviews.","Research role requirements and work-permit eligibility for each target country."]]];
+const chip=k=>{const[n,u,c,i]=L[k];return`<a class="logo" href="${u}" target="_blank" rel="noopener"><span class="mk" style="background:${c}">${i}</span>${n}</a>`};
+document.getElementById('heroChips').innerHTML=["pt","hf","lc","ol","dk","az"].map(k=>`<span class="badge"><span class="mk" style="background:${L[k][2]};width:22px;height:22px">${L[k][3]}</span>${L[k][0]}</span>`).join('');
+document.getElementById('stages').innerHTML=S.map((s,i)=>`<section class="stage"><div class="sh"><div class="ico" style="background:${s[1]}"><svg class="ic"><use href="#${s[0]}"/></svg></div><h2>${s[2]}</h2><span class="wk">${s[3]}</span></div>
+<div class="sb"><p><strong>Goal:</strong> ${s[4]}</p><p><strong>Learn:</strong> ${s[5]}</p><div class="logos">${s[6].map(chip).join('')}</div>
+<div class="proj"><svg class="ic"><use href="#layers"/></svg><div><strong>${s[7][0]}:</strong> ${s[7][1]}</div></div>
+${s[8].map((t,j)=>{const id=`s${i+1}${'abcd'[j]}`;return`<div class="task"><input type="checkbox" id="${id}"><label for="${id}">${t}</label></div>`}).join('')}</div></section>`).join('');
+document.querySelectorAll('.sh').forEach(h=>h.onclick=()=>h.parentElement.classList.toggle('c'));
+// progress
+const boxes=[...document.querySelectorAll('input[type=checkbox]')],K='aiEngineerRoadmapProgress_v1';let flt='all';
+function save(){const s={};boxes.forEach(b=>s[b.id]=b.checked);try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}upd()}
+function upd(){const n=boxes.filter(b=>b.checked).length,p=Math.round(n/boxes.length*100);
+bar.style.width=p+'%';pt.textContent=`${p}% completed (${n} of ${boxes.length} tasks)`;rt.textContent=p+'%';ring.style.setProperty('--pct',p);
+boxes.forEach(b=>b.closest('.task').classList.toggle('done',b.checked));
+const t=q.value.trim().toLowerCase();document.querySelectorAll('.stage').forEach(s=>{const bs=[...s.querySelectorAll('input')],d=bs.every(b=>b.checked);
+s.classList.toggle('hidden',!((!t||s.textContent.toLowerCase().includes(t))&&(flt==='all'||(flt==='done'&&d)||(flt==='todo'&&!d))))})}
+function resetP(){if(confirm('Clear all roadmap checkmarks on this browser?')){boxes.forEach(b=>b.checked=false);save()}}
+let sv={};try{sv=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+boxes.forEach(b=>{b.checked=!!sv[b.id];b.onchange=save});q.oninput=upd;
+document.querySelectorAll('.flt').forEach(b=>b.onclick=()=>{document.querySelectorAll('.flt').forEach(x=>x.classList.remove('on'));b.classList.add('on');flt=b.dataset.f;upd()});
+upd();
+// theme
+const R=document.documentElement;try{const t=localStorage.getItem('aiEngineerRoadmapTheme');if(t)R.dataset.theme=t}catch(e){}
+theme.onclick=()=>{const d=R.dataset.theme?R.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;R.dataset.theme=d?'light':'dark';try{localStorage.setItem('aiEngineerRoadmapTheme',R.dataset.theme)}catch(e){}};
+// back to top
+document.getElementById('top').onclick=()=>scrollTo({top:0,behavior:'smooth'});addEventListener('scroll',()=>document.getElementById('top').classList.toggle('v',scrollY>500),{passive:true});
+// neural-net hero
+(()=>{const s=document.getElementById('net'),N='http://www.w3.org/2000/svg',cols=[3,5,5,3],W=1000,H=300;s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.setAttribute('preserveAspectRatio','xMaxYMid slice');
+const P=cols.map((c,i)=>Array.from({length:c},(_,j)=>[560+i*130,H/(c+1)*(j+1)]));let h='';
+for(let i=0;i<P.length-1;i++)P[i].forEach(a=>P[i+1].forEach(b=>h+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#9db4ff" stroke-opacity=".35"/>`));
+P.flat().forEach((p,i)=>h+=`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#c9d6ff"><animate attributeName="opacity" values=".4;1;.4" dur="${2+i%4*.5}s" repeatCount="indefinite"/></circle>`);s.innerHTML=h})();
+</script></body></html>
